@@ -18,3 +18,20 @@ This website is a result of years of constant learning. The template was purchas
 Currently, it features a full-stack custom CMS backend built on top of [Ruby on Rails](https://rubyonrails.org/) and a frontend powered by [Vue.js](https://vuejs.org/) with a print friendly feature. It is deployed on [Heroku](https://www.heroku.com/). Backend tests are written in [RSpec](http://rspec.info/), frontend tests are written in [Jest](https://jestjs.io/) and end-to-end tests are written in [Cypress](https://www.cypress.io/).
 
 All pipelines are managed by [Github Actions](https://github.com/features/actions) [scriptss](./.github/workflows/) and works automatically (pull request application deployment is managed by Heroku). Maintainability is managed by [Code Climate](https://codeclimate.com/github/gmmcal/gmmcal.com.br) and code security is managed by [Hakiri](https://hakiri.io/github/gmmcal/gmmcal.com.br/).
+
+# Supported Devices
+
+This website should run in all major browsers in both mobile and desktop versions. The supported browser list is featured below
+
+### Desktop
+
+* Firefox - Fully supported on latest release and should work on most recent ones either.
+* Chrome - Fully supported on latest release and should work on most recent ones either.
+* Safari - Fully supported on latest release and should work on most recent ones either.
+* Internet Explorer - Partially supported on IE11 and Edge. Some animations might not be present.
+
+### Mobile
+
+* Android - It should work on Chrome mobile in on latest releases. Wasn't tested on Android Browser.
+* iOS - Should work on iOS >= 9, but it is fully supported on latest release.
+* Windows Phone - Wasn't tested.
