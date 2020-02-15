@@ -14,6 +14,6 @@ Backend tests are written in Ruby using RSpec. To run the tests, run `rspec` on 
 Frontend tests are written in Javascript using Jest. To run the tests, run `yarn test` and test suite will be running in watch mode. To run the test suite without test mode, you can run `yarn test:once`.
 
 ### End-to-end
-![Cypress](https://img.shields.io/badge/Cypress-v3.8.1-green.svg?logo=Cypress)
+![Cypress](https://img.shields.io/badge/Cypress-v4.0.1-green.svg?logo=Cypress)
 
 End-to-end tests are written in Javascript using Cypress. To run the tests, run `yarn cypress` and cypress dashboard will open. To run the test suite without cypress dashboard, run `yarn cypress:ci`. Currently, Cypress only support tests on Chrome, so it is a dependency if you want to run end-to-end tests.
