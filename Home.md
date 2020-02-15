@@ -6,11 +6,11 @@ My personal website code, playground and learning lab. You can find a live versi
 ![Postgres](https://img.shields.io/badge/Postgres-v11.4-green.svg?logo=Postgresql)
 
 ![Rails](https://img.shields.io/badge/Rails-v6.0.2.1-green.svg?logo=Rails)
-![Vue](https://img.shields.io/badge/VueJS-v2.6.10-green.svg?logo=Vue.js)
+![Vue](https://img.shields.io/badge/VueJS-v2.6.11-green.svg?logo=Vue.js)
 
 ![Bundler](https://img.shields.io/badge/Bundler-v2.1.2-green.svg?logo=Bundler)
 ![NPM](https://img.shields.io/badge/NPM-v6.11.3-green.svg?logo=NPM)
-![Yarn](https://img.shields.io/badge/Yarn-v1.21.1-green.svg?logo=Yarn)
+![Yarn](https://img.shields.io/badge/Yarn-v1.22.0-green.svg?logo=Yarn)
 ![Webpack](https://img.shields.io/badge/Webpack-v4.41.5-green.svg?logo=Webpack)
 
 This website is a result of years of constant learning. The template was purchased at [ThemeForest](https://themeforest.net/item/flato-responsive-resume-personal-portfolio-temp/6486867) in 2014 and customized by me, with help from [Mac Giovanni](https://github.com/maclevison) and [Carlyson Oliveira](https://github.com/carlyson).
