@@ -1,6 +1,3 @@
-[![CodeClimate Maintainability](https://api.codeclimate.com/v1/badges/b5a87ae608a9e3957042/maintainability)](https://codeclimate.com/github/gmmcal/gmmcal.com.br/maintainability)
-[![CodeClimate Test Coverage](https://api.codeclimate.com/v1/badges/b5a87ae608a9e3957042/test_coverage)](https://codeclimate.com/github/gmmcal/gmmcal.com.br/test_coverage)
-
 This application is covered by tests on backend, frontend and end-to-end (browser) tests. All tests are located in `spec` folder.
 
 ### Backend
