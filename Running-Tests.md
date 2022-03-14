@@ -5,11 +5,6 @@ This application is covered by tests on backend, frontend and end-to-end (browse
 
 Backend tests are written in Ruby using RSpec. To run the tests, run `rspec` on your terminal.
 
-### Frontend
-![Jest](https://img.shields.io/badge/Jest-v25.1.0-green.svg?logo=Jest)
-
-Frontend tests are written in Javascript using Jest. To run the tests, run `yarn test` and test suite will be running in watch mode. To run the test suite without test mode, you can run `yarn test:once`.
-
 ### End-to-end
 ![Cypress](https://img.shields.io/badge/Cypress-v4.0.1-green.svg?logo=Cypress)
 
