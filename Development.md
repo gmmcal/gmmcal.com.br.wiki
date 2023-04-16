@@ -2,7 +2,7 @@
 
 ## Requirements
 
-The latest version of this app was built to be used with Ruby 2.7.x, but it should work on any Ruby >= 2.6. It also requires Postgres 11.0, Node 12.0 and Yarn 1.21.
+The latest version of this app was built to be used with Ruby 3.1.x, but it should work on any Ruby >= 2.6. It also requires Postgres > 11.0, Node 18 and Yarn 1.22.
 
 I'll not provide instructions on how to install them because this instructions could potentially be out-of-date soon.
 
@@ -36,15 +36,15 @@ After database credentials are set, run the following commands to make it ready 
 To run the application, you can run the following command.
 
 ```
-rails server
+bin/dev
 ```
 
-This will start local `rails` and `webpack` servers. By default, `rails` will run on port `3000` and `webpack` will run on port `3035`. Make sure there are nothing else running on those ports.
+This will install `foreman` start local server with all dependencies. By default, `rails` will run on port `3000`. Make sure there are nothing else running on this port.
 
 If everything is fine, go to your browser and load [http://localhost:3000](http://localhost:3000) to view the website.
 
-You can also use [Foreman](https://github.com/ddollar/foreman), [Overmind](https://github.com/DarthSim/overmind) or any other process starter that is [Procfile](Procfile) based. If you use any of those tools, look at the documentation on how to start a specific set of processes. You only need to start `web` and `webpack` processes. The `release` process is used for deployment flow.
+You can also use [Overmind](https://github.com/DarthSim/overmind) or any other process starter that is [Procfile](Procfile.dev) based. If you use any of those tools, look at the documentation on how to start a specific set of processes.
 
 ### Admin
 
-Admin page is accessible via `/admin` path. Development credentials are provided on [seed](db/seeds.rb) script.
+Admin page is accessible via `/admin` path. Development credentials are provided on [seed](lib/seed_manager.rb) script.
