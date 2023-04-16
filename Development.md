@@ -43,7 +43,7 @@ This will install `foreman` start local server with all dependencies. By default
 
 If everything is fine, go to your browser and load [http://localhost:3000](http://localhost:3000) to view the website.
 
-You can also use [Overmind](https://github.com/DarthSim/overmind) or any other process starter that is [Procfile](Procfile.dev) based. If you use any of those tools, look at the documentation on how to start a specific set of processes.
+You can also use [Overmind](https://github.com/DarthSim/overmind) or any other process starter that is [Procfile](../blob/master/Procfile.dev) based. If you use any of those tools, look at the documentation on how to start a specific set of processes.
 
 ### Admin
 
