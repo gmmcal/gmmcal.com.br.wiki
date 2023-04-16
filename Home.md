@@ -1,13 +1,13 @@
 My personal website code, playground and learning lab. You can find a live version of this website at [www.gustavocunha.dev](https://www.gustavocunha.dev)
 
 # Features
-![Ruby](https://img.shields.io/badge/Ruby-v2.7.0-green.svg?logo=Ruby)
-![Node](https://img.shields.io/badge/Node-v12.0.0-green.svg?logo=Node.js)
+![Ruby](https://img.shields.io/badge/Ruby-v3.1.x-green.svg?logo=Ruby)
+![Node](https://img.shields.io/badge/Node-v18.12-green.svg?logo=Node.js)
 ![Postgres](https://img.shields.io/badge/Postgres-v11.4-green.svg?logo=Postgresql)
 
-![Rails](https://img.shields.io/badge/Rails-v6.0.2.1-green.svg?logo=Rails)
+![Rails](https://img.shields.io/badge/Rails-v7.x-green.svg?logo=Rails)
 
-![Bundler](https://img.shields.io/badge/Bundler-v2.1.2-green.svg?logo=Bundler)
+![Bundler](https://img.shields.io/badge/Bundler-v2.4.x-green.svg?logo=Bundler)
 ![NPM](https://img.shields.io/badge/NPM-v6.11.3-green.svg?logo=NPM)
 ![Yarn](https://img.shields.io/badge/Yarn-v1.22.0-green.svg?logo=Yarn)
 
