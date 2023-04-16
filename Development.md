@@ -47,4 +47,4 @@ You can also use [Overmind](https://github.com/DarthSim/overmind) or any other p
 
 ### Admin
 
-Admin page is accessible via `/admin` path. Development credentials are provided on [seed](lib/seed_manager.rb) script.
+Admin page is accessible via `/admin` path. Development credentials are provided on [seed](../blob/master/lib/seed_manager.rb) script.
