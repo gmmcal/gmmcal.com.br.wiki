@@ -2,8 +2,8 @@ My personal website code, playground and learning lab. You can find a live versi
 
 # Features
 ![Ruby](https://img.shields.io/badge/Ruby-v3.1.x-green.svg?logo=Ruby)
-![Node](https://img.shields.io/badge/Node-v18.12-green.svg?logo=Node.js)
-![Postgres](https://img.shields.io/badge/Postgres-v11.4-green.svg?logo=Postgresql)
+![Node](https://img.shields.io/badge/Node-v18.12.x-green.svg?logo=Node.js)
+![Postgres](https://img.shields.io/badge/Postgres-v15.x-green.svg?logo=Postgresql)
 
 ![Rails](https://img.shields.io/badge/Rails-v7.x-green.svg?logo=Rails)
 
