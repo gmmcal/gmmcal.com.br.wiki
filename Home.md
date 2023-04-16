@@ -13,7 +13,7 @@ My personal website code, playground and learning lab. You can find a live versi
 
 This website is a result of years of constant learning. The template was purchased at [ThemeForest](https://themeforest.net/item/flato-responsive-resume-personal-portfolio-temp/6486867) in 2014 and customized by me, with help from [Mac Giovanni](https://github.com/maclevison) and [Carlyson Oliveira](https://github.com/carlyson).
 
-Currently, it features a full-stack custom CMS backend built on top of [Ruby on Rails](https://rubyonrails.org/) and a full-stack frontend with a print friendly feature. It is deployed on [Heroku](https://www.heroku.com/). Backend tests are written in [RSpec](http://rspec.info/) and end-to-end tests are written in [Cypress](https://www.cypress.io/).
+Currently, it features a full-stack custom CMS backend built on top of [Ruby on Rails](https://rubyonrails.org/) and a full-stack frontend with a print friendly feature. It is deployed on [Render](https://www.render.com/). Backend tests are written in [RSpec](http://rspec.info/) and end-to-end tests are written in [Cypress](https://www.cypress.io/).
 
 All pipelines are managed by [Github Actions](https://github.com/features/actions) [scriptss](./.github/workflows/) and works automatically (pull request application deployment is managed by Heroku). Maintainability is managed by [Code Climate](https://codeclimate.com/github/gmmcal/gmmcal.com.br) and code security is managed by [Hakiri](https://hakiri.io/github/gmmcal/gmmcal.com.br/).
 
