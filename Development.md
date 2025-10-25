@@ -2,7 +2,7 @@
 
 ## Requirements
 
-The latest version of this app was built to be used with Ruby 3.1.x, but it should work on any Ruby >= 2.6. It also requires Postgres > 11.0, Node 18 and Yarn 1.22.
+The latest version of this app was built to be used with Ruby 3.4.x, but it should work on any Ruby >= 2.6. It also requires Postgres > 11.0, Node 20 and Yarn 4.5.
 
 I'll not provide instructions on how to install them because this instructions could potentially be out-of-date soon.
 
