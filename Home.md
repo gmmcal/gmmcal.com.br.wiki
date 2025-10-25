@@ -5,7 +5,7 @@ My personal website code, playground and learning lab. You can find a live versi
 ![Node](https://img.shields.io/badge/Node-v20.11.x-green.svg?logo=Node.js)
 ![Postgres](https://img.shields.io/badge/Postgres-v16.x-green.svg?logo=Postgresql)
 
-![Rails](https://img.shields.io/badge/Rails-v8.x-green.svg?logo=Rails)
+![Rails](https://img.shields.io/badge/Rails-v8.1.x-green.svg?logo=Rails)
 
 ![Bundler](https://img.shields.io/badge/Bundler-v2.7.x-green.svg?logo=Bundler)
 ![NPM](https://img.shields.io/badge/NPM-v10.2.x-green.svg?logo=NPM)
