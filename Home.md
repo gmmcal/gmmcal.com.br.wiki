@@ -1,15 +1,15 @@
 My personal website code, playground and learning lab. You can find a live version of this website at [www.gustavocunha.dev](https://www.gustavocunha.dev)
 
 # Features
-![Ruby](https://img.shields.io/badge/Ruby-v3.1.x-green.svg?logo=Ruby)
-![Node](https://img.shields.io/badge/Node-v18.12.x-green.svg?logo=Node.js)
-![Postgres](https://img.shields.io/badge/Postgres-v15.x-green.svg?logo=Postgresql)
+![Ruby](https://img.shields.io/badge/Ruby-v3.4.x-green.svg?logo=Ruby)
+![Node](https://img.shields.io/badge/Node-v20.11.x-green.svg?logo=Node.js)
+![Postgres](https://img.shields.io/badge/Postgres-v16.x-green.svg?logo=Postgresql)
 
-![Rails](https://img.shields.io/badge/Rails-v7.x-green.svg?logo=Rails)
+![Rails](https://img.shields.io/badge/Rails-v8.x-green.svg?logo=Rails)
 
-![Bundler](https://img.shields.io/badge/Bundler-v2.4.x-green.svg?logo=Bundler)
-![NPM](https://img.shields.io/badge/NPM-v7.5.x-green.svg?logo=NPM)
-![Yarn](https://img.shields.io/badge/Yarn-v1.22.x-green.svg?logo=Yarn)
+![Bundler](https://img.shields.io/badge/Bundler-v2.7.x-green.svg?logo=Bundler)
+![NPM](https://img.shields.io/badge/NPM-v10.2.x-green.svg?logo=NPM)
+![Yarn](https://img.shields.io/badge/Yarn-v4.5.x-green.svg?logo=Yarn)
 
 This website is a result of years of constant learning. The template was purchased at [ThemeForest](https://themeforest.net/item/flato-responsive-resume-personal-portfolio-temp/6486867) in 2014 and customized by me, with help from [Mac Giovanni](https://github.com/maclevison) and [Carlyson Oliveira](https://github.com/carlyson).
 
